@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Party</title>
+    <style>
+        body {
+            background-color: #0d0d12;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .invite-card {
+            background-color: #1a1b26;
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0px 15px 40px rgba(138, 43, 226, 0.25);
+            max-width: 450px;
+        }
+        .invite-card h1 {
+            color: #ffffff;
+            font-size: 32px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        .invite-card p {
+            color: #a9a9b3;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+        .invite-card button {
+            background-color: #8a2be2;
+            color: #ffffff;
+            border: none;
+            border-radius: 20px;
+            padding: 15px 35px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0px 8px 20px rgba(138, 43, 226, 0.4);
+        }
+        .invite-card button:hover {
+            background-color: #9d4edd;
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0px 12px 25px rgba(157, 78, 221, 0.6);
+        }
+        @media (max-width :768px) {
+            .invite-card {
+                width: 90%;
+                margin: 20px auto;
+                padding: 20px;
+                box-sizing: border-box;
+            }
+
+            .invite-card h1 {
+                font-size: 24px;
+            }
+
+            .invite-card button {
+                width: 100%;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invite-card">
+        <h1>Grand Celebration</h1>
+        <p>Saturday, 15th August| 8:00 PM| The Grand Hotel</p>
+        <button type="button" id="unlock-card" onclick="changeText()">Unlock My Invite</button>
+    </div>
+    <script>
+        function changeText()
+        {
+            document.getElementById("unlock-card").innerHTML = "Congratulations! Your VIP Pass is Confirmed";
+            document.getElementById("unlock-card").style.backgroundColor = "#ffd700";
+            document.getElementById("unlock-card").style.color = "#000000";
+        }
+    </script>
+</body>
+</html>
